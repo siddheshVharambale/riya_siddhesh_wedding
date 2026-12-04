@@ -33,3 +33,6 @@ A mobile-first static wedding invitation for GitHub Pages.
 - The audio is the exact 20.28-second recording supplied in the chat, packaged as an MP3 and set to loop.
 - The song starts when the guest taps the R&S seal. Some browsers may pause audio if the device is muted or the browser blocks media.
 - Test the invitation on a phone before sharing it with guests.
+
+
+Version 12: improved text/background contrast and replaced overlapping decorative layers with a subtle, slow rotating mandala behind the content. The couple photo page and teal sealed front cover are preserved.
