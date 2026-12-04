@@ -1,13 +1,35 @@
-# Riya & Siddhesh Wedding Invitation
+# Riya & Siddhesh — Wedding Invitation
 
-## Publish with GitHub Pages
-1. Extract this ZIP.
-2. Upload `index.html` and the complete `assets` folder to the root of a GitHub repository.
-3. In GitHub, open **Settings → Pages**.
-4. Select **Deploy from a branch**, choose `main` and `/(root)`, then Save.
-5. Wait for the Pages URL to appear.
+A mobile-first static wedding invitation for GitHub Pages.
 
-Keep the folder structure unchanged. The couple photograph, transparent monogram, Shiva–Parvati artwork, Ganpati mark and background music are loaded from `assets/`.
+## Opening experience
+- Full-screen, full-height deep-teal double doors cover the entire first view, with a red R&S wax seal and no Ganpati or other emblem on the cover.
+- The R&S monogram is used as the central gold wax seal.
+- Tap the seal: the two doors swing outward, then the door scene softly dissolves to reveal the invitation beneath.
+- The supplied Mangalyam audio is included and begins on the seal tap, then loops.
+- Browser autoplay restrictions are respected: the guest's tap is the user gesture that starts the music.
 
-## Audio note
-The page attempts to autoplay the looping instrumental. Browsers may block sound until the visitor interacts with the page once; the page retries on the first tap/click/key press. There is no music button.
+## Design features
+- Ganpati emblem appears on the invitation page, not on the front-door cover.
+- Riya & Siddhesh names with vertical separation to prevent ampersand overlap.
+- Animated scroll reveals, staggered celebration cards, wedding time, countdown .
+- Couple photograph, transparent R&S monogram and supplied visual assets.
+- Static HTML/CSS/JavaScript; no build step required.
+
+## Event details
+- 19 January 2027: Engagement 1:00 PM, Haldi 3:00 PM, Sangeet 6:30 PM.
+- 20 January 2027: Mangalashtaka & Wedding Ceremony, 12:37 PM.
+- Venue: Nisarga Cottage Resort.
+
+## Deploy on GitHub Pages
+1. Create a GitHub repository.
+2. Upload the contents of this folder to the repository root. `index.html` must sit beside `assets/`.
+3. Open **Settings → Pages**.
+4. Choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
+5. Wait for GitHub Pages to publish.
+
+## Important
+- Upload the entire `assets/` folder. The supplied audio file is `assets/music/mangalyam.mp3`.
+- The audio is the exact 20.28-second recording supplied in the chat, packaged as an MP3 and set to loop.
+- The song starts when the guest taps the R&S seal. Some browsers may pause audio if the device is muted or the browser blocks media.
+- Test the invitation on a phone before sharing it with guests.

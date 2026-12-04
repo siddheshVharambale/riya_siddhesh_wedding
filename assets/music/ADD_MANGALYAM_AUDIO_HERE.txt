@@ -1,0 +1,1 @@
+Place the Mangalyam MP3 recording you want to use in this folder, name it mangalyam.mp3, then set the audio element source in index.html to assets/music/mangalyam.mp3.
