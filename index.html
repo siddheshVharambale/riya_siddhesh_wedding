@@ -104,6 +104,54 @@ p{line-height:1.8}.fine{font-size:10px;letter-spacing:.16em;text-transform:upper
  .music{right:10px;bottom:10px;padding:9px 12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Refined sacred header and wedding-date artwork */
+.ganpati-fixed{width:30px;height:30px;top:10px;padding:3px;background:rgba(250,246,236,.88);box-shadow:none;border-color:rgba(177,138,76,.45)}
+.ganpati-fixed img{object-fit:contain}
+.hero{padding-top:125px}
+.hero .monogram{width:min(190px,46vw);height:min(190px,46vw);margin:0 auto 30px}
+.hero .hero-sub{margin-top:20px}
+.wedding-day{isolation:isolate;min-height:100svh;display:flex;align-items:center;background:#173b35;position:relative}
+.wedding-day:before{content:"";position:absolute;inset:0;z-index:-2;background-image:url("assets/images/shiv-parvati-hands.webp");background-repeat:no-repeat;background-position:center center;background-size:contain;opacity:.34;z-index:0}
+.wedding-day:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(17,48,42,.78),rgba(17,48,42,.48) 48%,rgba(17,48,42,.78))}
+.wedding-day .wrap{padding:42px 24px;background:rgba(18,53,46,.48);border:1px solid rgba(220,190,132,.42);box-shadow:0 18px 55px rgba(0,0,0,.12);backdrop-filter:blur(1.5px);max-width:690px}
+.wedding-day .kicker{letter-spacing:.24em}
+.wedding-day h2{font-size:clamp(48px,9vw,82px)}
+.wedding-day .wedding-time{letter-spacing:.03em}
+.wedding-day .wedding-label{font-size:clamp(11px,2vw,14px);letter-spacing:.22em}
+.wedding-day .fine{max-width:450px;margin:24px auto 0;color:#f0e6d5}
+.music{display:none!important}
+@media(max-width:620px){
+ .ganpati-fixed{width:27px;height:27px;top:8px}
+ .hero{padding-top:105px}
+ .hero .monogram{width:150px;height:150px}
+ .wedding-day{min-height:100svh;padding:75px 16px}
+ .wedding-day:before{background-size:auto 88%;background-position:center 46%;opacity:.40}
+ .wedding-day:after{background:linear-gradient(180deg,rgba(17,48,42,.64),rgba(17,48,42,.40) 48%,rgba(17,48,42,.70))}
+ .wedding-day .wrap{padding:38px 15px}
+}
+
+
+/* Final couple portrait, transparent monogram and full-bleed sacred wedding backdrop */
+.monogram{width:min(220px,52vw)!important;height:min(220px,52vw)!important;background:transparent!important;border:0!important;box-shadow:none!important;overflow:visible!important}
+.monogram img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 5px 12px rgba(88,61,20,.16))}
+.footer-art{width:min(230px,58vw);height:auto;object-fit:contain;object-position:center;background:transparent;border:0;border-radius:0;opacity:1}
+.couple-portrait{width:min(430px,88vw);margin:34px auto 20px;padding:9px;background:#fffaf1;border:1px solid var(--gold);box-shadow:0 18px 42px rgba(47,40,25,.17)}
+.couple-portrait img{width:100%;height:auto;max-height:690px;object-fit:contain;display:block}
+.wedding-day{min-height:100svh;padding:90px 20px;display:flex;align-items:center;isolation:isolate;position:relative;background:#153a34}
+.wedding-day:before{content:"";position:absolute;inset:0;z-index:-2;background:url("assets/images/shiv-parvati-hands.webp") center center/cover no-repeat;opacity:1}
+.wedding-day:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,39,35,.72),rgba(13,39,35,.36) 50%,rgba(13,39,35,.68))}
+.wedding-day .wrap{background:rgba(15,48,42,.32);border:1px solid rgba(226,196,139,.56);padding:clamp(28px,6vw,58px) 22px;backdrop-filter:blur(1px);box-shadow:0 16px 55px rgba(0,0,0,.12)}
+.wedding-day h2{color:#fff4df;text-shadow:0 2px 14px rgba(0,0,0,.24)}
+.wedding-day .fine{color:#fff1dd}
+@media(max-width:620px){
+ .monogram{width:168px!important;height:168px!important}
+ .couple-portrait{width:min(390px,88vw);padding:6px}
+ .wedding-day{min-height:100svh;padding:75px 14px}
+ .wedding-day:before{background-position:center center;background-size:cover}
+ .wedding-day:after{background:linear-gradient(180deg,rgba(13,39,35,.60),rgba(13,39,35,.32) 48%,rgba(13,39,35,.72))}
+}
+
 </style>
 </head>
 <body>
@@ -112,14 +160,12 @@ p{line-height:1.8}.fine{font-size:10px;letter-spacing:.16em;text-transform:upper
 <nav class="site-nav" aria-label="Invitation navigation">
  <a href="#couple">Our story</a><a href="#celebrations">The celebrations</a><a href="#venue">Venue</a><a href="#rsvp">Join us</a>
 </nav>
-<button class="music" id="musicToggle" type="button">♫ Play wedding music</button>
-<audio id="music" src="assets/music/shiv-parvati-wedding-score.mp3" preload="none" loop></audio>
+<audio id="music" src="assets/music/shiva-parvati-instrumental.mp3" preload="auto" autoplay loop playsinline></audio>
 
 <header class="section hero" id="top">
  <div class="wrap reveal">
   
-  <div class="monogram"><img src="assets/images/rs-monogram.webp" alt="Riya and Siddhesh gold monogram"></div>
-  <figure class="sacred-hero-photo"><img src="assets/images/shiv-parvati-hands.webp" alt="The exact Shiva and Parvati joined-hands photograph selected by the couple"></figure>
+  <div class="monogram"><img src="assets/images/rs-monogram-transparent.png" alt="Riya and Siddhesh gold monogram"></div>
   <p class="kicker">Together with our families</p>
   <p class="fine">Joyfully invite you to celebrate the wedding of</p>
   <h1>Riya <span style="display:block;font-size:.48em;color:var(--gold);font-style:italic;margin:10px 0">&</span> Siddhesh</h1>
@@ -148,8 +194,8 @@ p{line-height:1.8}.fine{font-size:10px;letter-spacing:.16em;text-transform:upper
  <div class="wrap reveal">
   <p class="kicker">The couple</p><h2>Our story</h2>
   <p class="fine">A promise to walk together</p>
-  <figure class="blessing-ornament" style="width:min(350px,82vw);margin:32px auto 22px"><img src="assets/images/shiv-parvati-hands.webp" alt="Shiva and Parvati hands joined in blessing"></figure>
-  <p style="font:italic 23px/1.5 var(--serif);max-width:570px;margin:25px auto;color:var(--muted)">“May our hands remain joined through every season, with love, faith and grace.”</p>
+  <figure class="couple-portrait"><img src="assets/images/riya-siddhesh-couple.webp" alt="Riya and Siddhesh together"></figure>
+  <p style="font:italic 23px/1.5 var(--serif);max-width:570px;margin:25px auto;color:var(--muted)">“Two hearts, one journey, and a lifetime of memories to make together.”</p>
  </div>
 </section>
 
@@ -172,7 +218,6 @@ p{line-height:1.8}.fine{font-size:10px;letter-spacing:.16em;text-transform:upper
   <div class="rule"></div>
   <div class="wedding-time">12:37 PM</div>
   <p class="wedding-label">Mangalashtak & Wedding Ceremony</p>
-  <figure class="blessing-ornament" style="width:min(280px,72vw);margin:26px auto 0"><img src="assets/images/shiv-parvati-hands.webp" alt="Shiva and Parvati hands joined in blessing"></figure>
   <p class="fine" style="margin-top:25px">May the blessings of Shiva and Parvati guide our journey together</p>
  </div>
 </section>
@@ -211,7 +256,7 @@ p{line-height:1.8}.fine{font-size:10px;letter-spacing:.16em;text-transform:upper
 
 <footer class="section footer">
  <div class="wrap reveal">
-  <img class="footer-art" src="assets/images/rs-monogram.webp" alt="Riya and Siddhesh gold monogram">
+  <img class="footer-art" src="assets/images/rs-monogram-transparent.png" alt="Riya and Siddhesh gold monogram">
   <p class="kicker">With all our love</p>
   <div class="footer-names">Riya & Siddhesh</div>
   <div class="rule"></div>
@@ -229,12 +274,22 @@ document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
 document.getElementById('openSeal').addEventListener('click',()=>{
  document.getElementById('welcome').scrollIntoView({behavior:'smooth'});
 });
-const audio=document.getElementById('music'), toggle=document.getElementById('musicToggle');
-let playing=false;
-toggle.addEventListener('click',async()=>{
- if(!playing){try{await audio.play();playing=true;toggle.textContent='♫ Pause music'}catch(e){toggle.textContent='♫ Tap to play'}}
- else{audio.pause();playing=false;toggle.textContent='♫ Play wedding music'}
-});
+const audio=document.getElementById('music');
+audio.volume = 0.24;
+async function attemptBackgroundMusic(){
+ try{
+  await audio.play();
+  document.removeEventListener('pointerdown', attemptBackgroundMusic);
+  document.removeEventListener('touchstart', attemptBackgroundMusic);
+  document.removeEventListener('keydown', attemptBackgroundMusic);
+ }catch(error){
+  // Browsers may block autoplay until the guest interacts once; retry silently on first interaction.
+ }
+}
+attemptBackgroundMusic();
+document.addEventListener('pointerdown', attemptBackgroundMusic, {passive:true});
+document.addEventListener('touchstart', attemptBackgroundMusic, {passive:true});
+document.addEventListener('keydown', attemptBackgroundMusic);
 function updateCountdown(){
  const target=new Date('2027-01-20T12:37:00+05:30').getTime(), now=Date.now(), diff=Math.max(0,target-now);
  const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};

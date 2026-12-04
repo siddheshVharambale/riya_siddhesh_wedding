@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none"><g stroke="#a98243" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M50 13c-9 0-16 7-16 16 0 8 5 13 12 16-8 1-15 8-15 17 0 10 8 18 19 18 10 0 18-7 18-17 0-8-5-14-13-17 9-3 15-10 15-18 0-8-7-15-16-15z"/><path d="M50 15c-2 9-1 16 5 21 7 6 17 5 20-2 3-7-2-14-9-15M49 44c-2 8-1 14 4 19 5 5 13 6 18 2M37 31c-8-1-13 3-14 9-1 7 4 12 12 12M31 69c-7 0-12 5-12 11M69 70c7 0 12 5 12 11M42 83h16"/><path d="M50 5v8M13 50h8M79 50h8"/></g><circle cx="50" cy="50" r="45" stroke="#a98243" stroke-opacity=".42"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+<g stroke="#a98243" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 25c0-9 6-16 15-16s15 7 15 16"/>
+<path d="M18 24c-6 0-10 4-10 10 0 5 4 9 10 9h8"/>
+<path d="M46 24c6 0 10 4 10 10 0 5-4 9-10 9h-8"/>
+<path d="M32 10v20c0 8 7 10 7 17 0 5-4 8-9 8-4 0-7-3-7-7"/>
+<path d="M23 18c3 4 6 6 9 6 4 0 7-2 9-6"/>
+<path d="M26 43c2 2 4 3 7 3"/>
+</g><circle cx="32" cy="32" r="29" stroke="#a98243" stroke-opacity=".25"/>
+</svg>
